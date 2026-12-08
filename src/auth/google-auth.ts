@@ -1,5 +1,4 @@
 import { google, Auth } from 'googleapis';
-import { OAuth2Client } from 'google-auth-library';
 import fs from 'fs/promises';
 import path from 'path';
 import os from 'os';
